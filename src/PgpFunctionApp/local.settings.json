@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "PGP_USERNAME": "pgp@example.com",
+    "PGP_PASSPHRASE": "change-me-in-production"
+  }
+}

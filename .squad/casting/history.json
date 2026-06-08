@@ -1,0 +1,27 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "The Matrix",
+      "used_at": "2026-06-08",
+      "project": "AISDevWithGitHubSquad",
+      "agent_count": 8
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "aisdevwithgithubsquad-2026-06-08": {
+      "universe": "The Matrix",
+      "project": "AISDevWithGitHubSquad",
+      "created_at": "2026-06-08",
+      "agents": {
+        "morpheus": "Integration Architect",
+        "neo": "Backend Engineer",
+        "tank": "Data Engineer",
+        "dozer": "DevOps Engineer",
+        "seraph": "Security Engineer",
+        "oracle": "Business Analyst",
+        "switch": "QA Engineer",
+        "niobe": "Project Manager"
+      }
+    }
+  }
+}
